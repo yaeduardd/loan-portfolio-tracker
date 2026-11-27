@@ -2,14 +2,14 @@
 
 A small Excel tracker for loans that I made as a portfolio project. You put in a loan and its payments, and the Dashboard shows how much has been paid, what is late and which loans look risky.
 
-![Dashboard](images/dashboard.png)
-
 ## About this project
 A learning tool for tracking a small loan portfolio: payments, late loans, how heavy a client's debt is, and the planned payment schedule.
 It doesn't use real bank formulas or scoring models, so it can't approve loans or predict defaults.
 All data is made up. Use it for study, not for real lending decisions.
 
-![Dashboard charts](images/dashboard-charts.jpg)
+<img src="images/dashboard.png" width="600" alt="Dashboard">
+
+![Dashboard charts](images/dashboard-charts.png)
 
 ## How to use it
 1. Add each loan on the Loans sheet (green cells only).
