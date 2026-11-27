@@ -9,12 +9,12 @@ All data is made up. Use it for study, not for real lending decisions.
 
 <img src="images/dashboard.png" width="600" alt="Dashboard">
 
-![Dashboard charts](images/dashboard-charts.png)
-
 ## How to use it
 1. Add each loan on the Loans sheet (green cells only).
 2. Add each payment you receive on the Payments sheet.
 3. Open the Dashboard to see the numbers.
+
+<a href="images/dashboard-charts.png"><img src="images/dashboard-charts.png" width="600" alt="Dashboard charts"></a>
 
 The white and grey cells are formulas, so leave them alone.
 
@@ -31,7 +31,7 @@ The white and grey cells are formulas, so leave them alone.
 ## What to fill in (Loans)
 Loan ID, Client ID, issue date, amount, yearly interest rate, interest type (Annuity or Flat), number of months (1–24), first payment date, monthly income, monthly expenses and other monthly debt payments.
 
-![Loans sheet](images/loans.jpg)
+<a href="images/loans.png"><img src="images/loans.png" width="600" alt="Loans sheet"></a>
 
 One client can have several loans. Use the same Client ID and a new Loan ID.
 
