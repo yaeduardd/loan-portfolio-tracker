@@ -16,7 +16,6 @@ All data is made up. Use it for study, not for real lending decisions.
 
 <a href="images/dashboard-charts.png"><img src="images/dashboard-charts.png" width="600" alt="Dashboard charts"></a>
 
-The white and grey cells are formulas, so leave them alone.
 
 ## What's inside
 
